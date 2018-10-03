@@ -62,7 +62,7 @@ No registration or access necessary. Just go to the requested repository.
 
 |Link|Description|Access Status|Access Requirements|
 |---|---|---|---|
-|https://github.com/openETCS|ITEA2 openETCS Deliveries|ITEA2 openETCS deliveries|open|no requirements|
+|https://github.com/openETCS|ITEA2 openETCS Deliveries|open|no requirements|
 |https://github.com/BaseliyosJacob/openETCS-EUPL-Delivery|openETCS ICE-3/T/1 Deliveries|closed|openETCS Foundation e.v. (non profit organisation) membership|
 |https://github.com/BaseliyosJacob/Customer-Centric-Rail-Automation-System-Development|EU Railway Undertaking development for Rail Automation Systems|closed|Need to be part of the RU Group (to be requested by the group|
 |https://github.com/BaseliyosJacob/Freight-ATO-DB-AG-intern|DB internal group|closed|Need to be part of the DB internal group|
