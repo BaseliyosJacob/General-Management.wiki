@@ -50,6 +50,6 @@ No registration or access necessary. Just go to the requested repository.
 |Link|short Description|Access Status|Access Requirements|
 |---|---|---|---|
 |(https://github.com/openETCS)|ITEA2 openETCS Deliveries|open|no requirements|
-|13:45|Klaus-Rüdiger Hase|DB|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System|
+|(https://github.com/BaseliyosJacob/openETCS-EUPL-Delivery)|openETCS ICE-3/T/1 Deliveries|closed|openETCS Foundation e.v. (non profit organisation) membership|
 |14:00|Ralph Müller|Eclipse|How Open Source Collaborative Projects Improve Quality and Time-to-Market|
 |14:15|Stefan Rieger|TWT|Towards Interoperable Standards - the openETCS Approach|
