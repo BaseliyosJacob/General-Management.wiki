@@ -8,9 +8,9 @@
 Please send me your git-hub username and the requested repository you need access to (baseliyos.jacob@deutschebahn.com). Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
 As soon your request has been approved by the admin (baseliyos.jacob@deutschebahn.com), you will receive an invitation email, which need to be confirmed. Access is grant as soon you confirm the invitation and you are logged in.
-* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!! 
+* **Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!!**
 
-* If you haven not already a git-hub username:
+* **If you haven not already a git-hub username:**
 Please register [here](https://github.com) and send your Username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below. For the rest please go to to "if you have already a git-hub name.
 ### Overview Repositories, Link, Description, Access Status and Access Requirements
@@ -33,7 +33,9 @@ No registration or access necessary. Just go to the requested repository.
 * Go to the requested repository.
 * Click on issues.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG)
-* Click on new issue, give a headline, describe the issue, label it and assign to somebody who is registrated within the repository.
+* Click on new issue, title the issue, leave a comment in the issue, label it and assign to somebody who is registrated within the repository.
+* Click on submit new issue.
+* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issuetracker.JPG)
 
 ## Check and download documents
 * Go to the requested repository.
