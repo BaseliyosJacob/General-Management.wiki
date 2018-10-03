@@ -1,12 +1,23 @@
 ## Overview Repositories
 * Edited by Baseliyos Jacob, DB Cargo AG
+* Overview of the repositories as working platform within railway companies and industry. 
+
+## How to register:
+* If you have already a git-hub username:
+Please send me your git-hub username and the requested repository you need access to [here] (baseliyos.jacob@deutschebahn.com). Access will grant as soon requirements are fulfilled.
+Requirements to be reviewed in the table below.
+
+* If you haven not already a git-hub username:
+Please register here [here] (https://github.com) and send your Username for access to the requested repository you need to access [here] (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
+Requirements to be reviewed in the table below.
+
 
 ## Access to open repositories: no registration necessary
 The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
 
 ## Access to open repositories: registration necessary
 Please register here [here] (https://github.com) and send your Username for access to the requested repository [here] (baseliyos.jacob@deutschebahn.com)
-The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
+
 
 ## Poster
 We at TWT are currently working on a poster which can be displayed at the booth of partners. ERSA has expressed their interest. It will be based on the Flyer above but not list the InnoTrans programme.
