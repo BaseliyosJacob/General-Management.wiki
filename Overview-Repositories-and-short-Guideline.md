@@ -65,6 +65,6 @@ No registration or access necessary. Just go to the requested repository.
 |https://github.com/openETCS|ITEA2 openETCS Deliveries|open|no requirements|
 |https://github.com/BaseliyosJacob/openETCS-EUPL-Delivery|openETCS ICE-3/T/1 Deliveries|closed|openETCS Foundation e.v. (non profit organisation) membership|
 |https://github.com/BaseliyosJacob/Customer-Centric-Rail-Automation-System-Development|EU Railway Undertaking development for Rail Automation Systems|closed|Need to be part of the RU Group (to be requested by the group|
-|https://github.com/BaseliyosJacob/Freight-ATO-DB-AG-intern|DB internal group|closed|Need to be part of the DB internal group|
-|https://github.com/BaseliyosJacob/Freight_ATO|IP 2/IP 5 Cargo ATO/X2Rail 3 WP 10/ARCC working group|closed|Need to be part of IP 2/IP 5 working group (to be requested by the group admin)|
+|https://github.com/BaseliyosJacob/Freight-ATO-DB-AG-intern|DB internal Cargo ATO closed group|closed|Need to be part of the DB internal group|
+|https://github.com/BaseliyosJacob/Freight_ATO|IP 2/IP 5 Cargo ATO/X2Rail 3 WP 10/ARCC closed working group|closed|Need to be part of IP 2/IP 5 working group (to be requested by the group admin)|
 |https://github.com/BaseliyosJacob/Students_ETCS_ATO_and_more-|For students, masterthesis, bachelorthesis and learna about systemengingeering, ETCS, ATO ,..|closed|Need to be part of IP 2/IP 5 working group (to be requested by the group admin)|
