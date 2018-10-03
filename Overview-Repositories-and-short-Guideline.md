@@ -11,7 +11,7 @@ As soon your request has been approved by the admin (baseliyos.jacob@deutschebah
 * **Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!!**
 
 * **If you haven not already a git-hub username and registration:**
-Please register [here](https://github.com) and send your Username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com). **Next step:** please read "if you have already a git-hub username and registration."
+Please register [here](https://github.com) and send your username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com). **Next step:** please read "if you have already a git-hub username and registration."
 
 ### Overview Repositories, Link, Description, Access Status and Access Requirements
 * Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
@@ -37,7 +37,7 @@ No registration or access necessary. Just go to the requested repository.
 * Click on submit new issue.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issuetracker.JPG)
 
-## Check and download documents
+## Check and download documents and artefacts
 * Go to the requested repository.
 * Click on code.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
@@ -45,10 +45,18 @@ No registration or access necessary. Just go to the requested repository.
 * To download click on the requested document/artefact and click on download or raw.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Download.JPG)
 
+## How to upload document and artefacts
+* Go to the requested repository.
+* Click on code.
+* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
+* Click on the requested folder.
+* Click on "upload files"
+* https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload.JPG
+* Drag your file on the dedicated space or choose your files
+* Write a comment under commit changes
+* Click on commit changes
+* https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload1.JPG
 
-
-
-## Organisation
 
 ### Overview Repositories, Link, Description, Access Status and Access Requirements
 
