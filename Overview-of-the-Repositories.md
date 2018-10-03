@@ -6,12 +6,12 @@
 * If you have already a git-hub username:
 Please send me your git-hub username and the requested repository you need access to [here] (baseliyos.jacob@deutschebahn.com). Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
-* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user!!!
+* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!! Thank you very much
 
 * If you haven not already a git-hub username:
 Please register here [here](https://github.com) and send your Username for access to the requested repository you need to access [here] (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
-Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user!!!
+Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
 
 
 ## Access to open repositories: no registration necessary
