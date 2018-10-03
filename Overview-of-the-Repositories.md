@@ -11,14 +11,25 @@ Requirements to be reviewed in the table below.
 * If you haven not already a git-hub username:
 Please register here [here](https://github.com) and send your Username for access to the requested repository you need to access [here] (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
-Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
+* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
 
 
 ## Access to open repositories: no registration necessary
 The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
 
 ## Access to open repositories: registration necessary
-Please register here [here] (https://github.com) and send your Username for access to the requested repository [here] (baseliyos.jacob@deutschebahn.com)
+No registration or access necessary. Just go to the requested repository.
+
+## Go to the issue tracker and open issues
+* Go to the requested repository.
+* Click on issues.
+* Click on the requested issues or use the filter.
+
+## Check and download documents
+* Go to the requested repository.
+* Click on code.
+* Click on the requested folder.
+* To download click on the requested document/artefact and click on download.
 
 
 ## Poster
