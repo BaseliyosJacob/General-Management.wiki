@@ -14,10 +14,10 @@ Requirements to be reviewed in the table below.
 * Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
 
 
-## Access to open repositories: no registration necessary
-The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
+## Access to closed repositories: registration necessary
+See - How to register.
 
-## Access to open repositories: registration necessary
+## Access to open repositories: no registration necessary
 No registration or access necessary. Just go to the requested repository.
 
 ## Go to the issue tracker and open issues
@@ -41,16 +41,13 @@ No registration or access necessary. Just go to the requested repository.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Download.JPG)
 
 
-## Poster
-We at TWT are currently working on a poster which can be displayed at the booth of partners. ERSA has expressed their interest. It will be based on the Flyer above but not list the InnoTrans programme.
+
 
 ## Organisation
 
-### Speakers' Corner Session 
-* Wednesday 24th September, 13:30-14:30
-* Speakers' Corner, Hall 14.2/15.2
+### Overview Repositories, Link, Description, Access Status and Access Requirements
 
-|Slot|Speaker|Organisation|Title|
+|Link|short Description|Access Status|Access Requirements|
 |---|---|---|---|
 |13:30|Jos Holtzer|NS|Catapulting the Railway Industry into the 21st Century|
 |13:45|Klaus-Rüdiger Hase|DB|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System|
