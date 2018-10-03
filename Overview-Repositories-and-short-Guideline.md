@@ -10,9 +10,9 @@ Requirements to be reviewed in the table below.
 As soon your request has been approved by the admin (baseliyos.jacob@deutschebahn.com), you will receive an invitation email, which need to be confirmed. Access is grant as soon you confirm the invitation and you are logged in.
 * **Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!!**
 
-* **If you haven not already a git-hub username:**
-Please register [here](https://github.com) and send your Username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
-Requirements to be reviewed in the table below. For the rest please go to to "if you have already a git-hub name.
+* **If you haven not already a git-hub username and registration:**
+Please register [here](https://github.com) and send your Username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com). **Next step:** please read "if you have already a git-hub username and registration."
+
 ### Overview Repositories, Link, Description, Access Status and Access Requirements
 * Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
 
