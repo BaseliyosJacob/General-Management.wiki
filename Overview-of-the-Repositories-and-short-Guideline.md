@@ -23,19 +23,19 @@ No registration or access necessary. Just go to the requested repository.
 ## Go to the issue tracker and open issues
 * Go to the requested repository.
 * Click on issues.
-* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG)
+*![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG)
 * Click on the requested issues or use use the sort funtion.
 
 ## How to generate issues
 * Go to the requested repository.
 * Click on issues.
-* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG)
+*![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG)
 * Click on new issue, give a headline, describe the issue, label it and assign to somebody who is registrated within the repository.
 
 ## Check and download documents
 * Go to the requested repository.
 * Click on code.
-![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
+*![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
 * Click on the requested folder.
 * To download click on the requested document/artefact and click on download.
 
