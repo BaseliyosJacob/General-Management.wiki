@@ -22,7 +22,7 @@ No registration or access necessary. Just go to the requested repository.
 
 ## Go to the issue tracker and open issues
 * Go to the requested repository.
-* Click on issues.
+* Click on issues. https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issues.JPG
 * Click on the requested issues or use the filter.
 
 ## Check and download documents
