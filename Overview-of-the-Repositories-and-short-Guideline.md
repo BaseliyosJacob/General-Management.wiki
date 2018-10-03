@@ -1,6 +1,7 @@
 ## Overview Repositories
-* Edited by Baseliyos Jacob, DB Cargo AG
+* Edited by Baseliyos Jacob, DB Cargo AG.
 * Overview of the repositories as working platform within railway companies and industry. 
+* Feel free to help me to improve this guiding page. Please document your helping proposals here [here](https://github.com/BaseliyosJacob/General-Management/issues/1).
 
 ## How to register:
 * If you have already a git-hub username:
