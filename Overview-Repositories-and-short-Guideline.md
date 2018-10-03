@@ -37,7 +37,7 @@ No registration or access necessary. Just go to the requested repository.
 * Click on submit new issue.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/Issuetracker.JPG)
 
-## Check and download documents and artefacts
+## How to check and download documents and artefacts
 * Go to the requested repository.
 * Click on code.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
@@ -51,11 +51,11 @@ No registration or access necessary. Just go to the requested repository.
 * ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/code.JPG)
 * Click on the requested folder.
 * Click on "upload files"
-* https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload.JPG
+* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload.JPG)
 * Drag your file on the dedicated space or choose your files
 * Write a comment under commit changes
 * Click on commit changes
-* https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload1.JPG
+* ![](https://github.com/BaseliyosJacob/General-Management/blob/master/Guideline/upload1.JPG)
 
 
 ### Overview Repositories, Link, Description, Access Status and Access Requirements
