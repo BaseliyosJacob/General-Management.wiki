@@ -7,7 +7,8 @@
 * If you have already a git-hub username:
 Please send me your git-hub username and the requested repository you need access to [here] (baseliyos.jacob@deutschebahn.com). Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
-* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!! Thank you very much
+As soon your request has been approved by the admin, you will receive a invitation email, which need to be confirmed. Access is grant as soon you confirm the invitation and you are logged in.
+* Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!! 
 
 
 * If you haven not already a git-hub username:
