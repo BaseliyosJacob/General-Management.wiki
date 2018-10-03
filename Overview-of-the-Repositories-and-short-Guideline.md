@@ -1,7 +1,7 @@
 ## Overview Repositories
 * Edited by Baseliyos Jacob, DB Cargo AG.
 * Overview of the repositories as working platform within railway companies and industry. 
-* Feel free to help me to improve this guiding page. Please document your helping proposals here [here](https://github.com/BaseliyosJacob/General-Management/issues/1).
+* Feel free to help me to improve this guiding page. Please document your helping ans welcome proposals here [here](https://github.com/BaseliyosJacob/General-Management/issues/1).
 
 ## How to register:
 * If you have already a git-hub username:
@@ -12,6 +12,7 @@ Requirements to be reviewed in the table below.
 * If you haven not already a git-hub username:
 Please register here [here](https://github.com) and send your Username for access to the requested repository you need to access [here] (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
+### Overview Repositories, Link, Description, Access Status and Access Requirements
 * Username: Please assemble your username by using Surname + lastname + company to have full transparency about the use e.g. BaseliyosJacobDB!!! Thank you very much.
 
 
