@@ -3,13 +3,12 @@
 * Overview of the repositories as working platform within railway companies and industry. 
 * Feel free to help me to improve this guiding page. Please document your helping ans welcome proposals here [here](https://github.com/BaseliyosJacob/General-Management/issues/1).
 
-## How to register:
-* If you have already a git-hub username and registration:
+## How to register to the repositories:
+* **If you have already a git-hub username and registration:**
 Please send me your git-hub username and the requested repository you need access to (baseliyos.jacob@deutschebahn.com). Access will grant as soon requirements are fulfilled.
 Requirements to be reviewed in the table below.
 As soon your request has been approved by the admin (baseliyos.jacob@deutschebahn.com), you will receive an invitation email, which need to be confirmed. Access is grant as soon you confirm the invitation and you are logged in.
 * Username: Please assemble your username by using Surname + lastname + company to have full transparency about the user e.g. BaseliyosJacobDB!!! 
-
 
 * If you haven not already a git-hub username:
 Please register [here](https://github.com) and send your Username for access to the requested repository you need to access to the admin (baseliyos.jacob@deutschebahn.com).  Access will grant as soon requirements are fulfilled.
