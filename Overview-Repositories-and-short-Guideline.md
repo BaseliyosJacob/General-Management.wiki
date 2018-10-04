@@ -18,7 +18,7 @@ Please register [here](https://github.com) and send your username for access to 
 
 
 ## Access to closed repositories: registration necessary
-See - How to register.
+To - How to register to the repositories.
 
 ## Access to open repositories: no registration necessary
 No registration or access necessary. Just go to the requested repository.
