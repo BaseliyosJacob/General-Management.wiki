@@ -6,10 +6,10 @@ GPS Ada compiler is necessary to rund the openETCS ICE 1/T/3 software and is as 
 How to rund the software:
 
 1. Download the openETCS software from folder.
-2. Download the GPS compiler.
-3. Open the GPS compiler.
+2. Download the GNAT compiler.
+3. Open the GNAT compiler.
 4. Create a new project - just take a random name for the project.
-5. Open within the GPS compiler -> projects -> properties -> directories.
+5. Open within the GNAT compiler -> projects -> properties -> directories.
 6. click on "+" and add the folder you put the openETCS software - make a hook on subdirectories.
 7. Go to -> Build -> Project -> Compile all sources -> Execute
 8. Go to -> Build -> Project -> Build all -> Execute
